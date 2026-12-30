@@ -4,7 +4,7 @@
 
 An entry for the PetFinder.my AI Fur Good hackathon on Kaggle.
 
-[Watch the demo video](https://youtu.be/9YtsD22t2Ds)
+[Try the live demo](https://karkurzehra-lang.github.io/the-day-i-hope-never-comes/) · [Watch the demo video](https://youtu.be/9YtsD22t2Ds)
 
 ## The idea
 
